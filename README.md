@@ -1,5 +1,7 @@
 # Music Analyzer MVP
 
+> **Protótipo arquivado.** Este foi o primeiro experimento de separação de músicas em faixas com Demucs. A ideia evoluiu para o [Stemma](https://github.com/Arthur-Luciani/stemma), que é o projeto mantido.
+
 Base do projeto com backend FastAPI, frontend React (Vite), Docker Compose e estrutura de storage para pipeline de separacao em stems com Demucs.
 
 ## Mapa de dependencias
